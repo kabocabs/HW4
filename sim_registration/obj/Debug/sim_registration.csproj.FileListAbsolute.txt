@@ -1,0 +1,11 @@
+C:\Users\arjay\OneDrive\Documents\HW3\sim_registration\bin\Debug\sim_registration.exe.config
+C:\Users\arjay\OneDrive\Documents\HW3\sim_registration\bin\Debug\sim_registration.exe
+C:\Users\arjay\OneDrive\Documents\HW3\sim_registration\bin\Debug\sim_registration.pdb
+C:\Users\arjay\OneDrive\Documents\HW3\sim_registration\obj\Debug\sim_registration.csproj.AssemblyReference.cache
+C:\Users\arjay\OneDrive\Documents\HW3\sim_registration\obj\Debug\sim_registration.Form1.resources
+C:\Users\arjay\OneDrive\Documents\HW3\sim_registration\obj\Debug\sim_registration.Form2.resources
+C:\Users\arjay\OneDrive\Documents\HW3\sim_registration\obj\Debug\sim_registration.Properties.Resources.resources
+C:\Users\arjay\OneDrive\Documents\HW3\sim_registration\obj\Debug\sim_registration.csproj.GenerateResource.cache
+C:\Users\arjay\OneDrive\Documents\HW3\sim_registration\obj\Debug\sim_registration.csproj.CoreCompileInputs.cache
+C:\Users\arjay\OneDrive\Documents\HW3\sim_registration\obj\Debug\sim_registration.exe
+C:\Users\arjay\OneDrive\Documents\HW3\sim_registration\obj\Debug\sim_registration.pdb
